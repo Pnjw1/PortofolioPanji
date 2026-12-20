@@ -131,6 +131,6 @@ npm run start
 
 - **Website**: [https://www.panjiwiguna.site](https://www.panjiwiguna.site)
 - **GitHub**: [https://github.com/Pnjw1](https://github.com/Pnjw1)
-- **LinkedIn**: [https://www.linkedin.com/in/panji-wiguna-dev](https://www.linkedin.com/in/panji-wiguna-dev)
+- **LinkedIn**: [https://www.linkedin.com/in/panji-wiguna/](https://www.linkedin.com/in/panji-wiguna/)
 - **Instagram**: [https://www.instagram.com/panjiwiiguna](https://www.instagram.com/panjiwiiguna)
 - **Email**: panjiwiguna98@gmail.com

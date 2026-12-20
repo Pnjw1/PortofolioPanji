@@ -4,7 +4,7 @@ export const SITE = {
   url: 'https://www.panjiwiguna.site',
   email: 'panjiwiguna98@gmail.com',
   github: 'https://github.com/Pnjw1',
-  linkedin: 'https://www.linkedin.com/in/panji-wiguna-dev',
+  linkedin: 'https://www.linkedin.com/in/panji-wiguna/',
   instagram: 'https://www.instagram.com/panjiwiiguna',
   whatsapp: 'https://wa.me/6288809409219',
 } as const;
